@@ -1,0 +1,48 @@
+{
+  "application": [
+    {
+      "id": "a5b1",
+      "firstName": "Arulkumar",
+      "lastName": "M",
+      "email": "ARULKUMAR10112001@GMAIL.COM",
+      "contact": "9566569565",
+      "gender": "male",
+      "selectedOption": "",
+      "resume": {},
+      "about": "html"
+    },
+    {
+      "id": "6339",
+      "firstName": "Arulkumar",
+      "lastName": "M",
+      "email": "ARULKUMAR10112001@GMAIL.COM",
+      "contact": "9566569565",
+      "gender": "male",
+      "selectedOption": "3",
+      "resume": {},
+      "about": "html"
+    },
+    {
+      "id": "942b",
+      "firstName": "murugan",
+      "lastName": "G",
+      "email": "murugan@gmail.com",
+      "contact": "6381802305",
+      "gender": "male",
+      "selectedOption": "5",
+      "resume": {},
+      "about": "hi html css"
+    },
+    {
+      "id": "da46",
+      "firstName": "anitha",
+      "lastName": "M",
+      "email": "anitha12@gmail.com",
+      "contact": "9566569565",
+      "gender": "female",
+      "selectedOption": "6",
+      "resume": {},
+      "about": "experience the great the opperintustic"
+    }
+  ]
+}

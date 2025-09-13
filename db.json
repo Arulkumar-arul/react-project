@@ -1,0 +1,193 @@
+{
+  "users": [
+      {
+      "id": "7766",
+      "title": "Full Stack developer",
+      "company": "wipro",
+      "location": "chennai",
+      "experience": "0-5 years",
+      "salary": "$12k-$20k",
+      "description": "front end, back-end, HTML, CSS"
+    },
+    {
+      "id": "38be",
+      "title": "Front-end",
+      "company": "Harman",
+      "location": "Bengaluru",
+      "experience": "0-2 years",
+      "salary": "18k-25k",
+      "description": "HTML,CSS,Javascript"
+    },
+    {
+      "id": "cd96",
+      "username": "ARULKUMAR",
+      "dob": "2025-09-13",
+      "mobilenumber": "09876543212",
+      "email": "arulkumar@gmail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "admin"
+    },
+    {
+      "id": "b33a",
+      "username": "ARULKUMAR10112001@GMAIL.COM",
+      "dob": "2025-09-25",
+      "mobilenumber": "09876543212",
+      "email": "arul@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": ""
+    },
+    {
+      "id": "7095",
+      "username": "ARULKUMAR10112001@GMAIL.COM",
+      "dob": "2025-09-25",
+      "mobilenumber": "09876543212",
+      "email": "arul@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "admin"
+    },
+    {
+      "id": "52c5",
+      "username": "ARULKUMAR10112001@GMAIL.COM",
+      "dob": "2025-09-25",
+      "mobilenumber": "09876543212",
+      "email": "arul@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "admin"
+    },
+    {
+      "id": "4ec3",
+      "username": "arul",
+      "dob": "2025-09-25",
+      "mobilenumber": "09876543212",
+      "email": "arul@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": ""
+    },
+    {
+      "id": "b2b3",
+      "username": "arul",
+      "dob": "2025-09-25",
+      "mobilenumber": "09876543212",
+      "email": "arul@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": ""
+    },
+    {
+      "id": "5634",
+      "username": "arul",
+      "dob": "2025-09-25",
+      "mobilenumber": "09876543212",
+      "email": "arul@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": ""
+    },
+    {
+      "id": "6185",
+      "username": "ARULKUMAR",
+      "dob": "2010-12-03",
+      "mobilenumber": "9566569565",
+      "email": "kumar123@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "user"
+    },
+    {
+      "id": "753f",
+      "username": "ARULKUMAR",
+      "dob": "2010-12-03",
+      "mobilenumber": "9566569565",
+      "email": "kumar123@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "user"
+    },
+    {
+      "id": "8958",
+      "username": "arul",
+      "dob": "2010-12-03",
+      "mobilenumber": "9566569565",
+      "email": "kumar123@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "user"
+    },
+    {
+      "id": "e519",
+      "username": "arul",
+      "dob": "2010-12-03",
+      "mobilenumber": "9566569565",
+      "email": "kumar123@mail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "user"
+    },
+    {
+      "id": "44f9",
+      "username": "anitha",
+      "dob": "2005-07-07",
+      "mobilenumber": "6381803205",
+      "email": "anitha12@gmail.com",
+      "password": "1234",
+      "qualification": "B.A",
+      "role": "user"
+    },
+    {
+      "id": "9f9d",
+      "username": "anitha",
+      "dob": "2005-07-07",
+      "mobilenumber": "6381803205",
+      "email": "anitha12@gmail.com",
+      "password": "1234",
+      "qualification": "B.A",
+      "role": "user"
+    },
+    {
+      "id": "7613",
+      "username": "murugan",
+      "dob": "2000-02-05",
+      "mobilenumber": "9566569565",
+      "email": "murugan@gmail.com",
+      "password": "arul123",
+      "qualification": "",
+      "role": "user"
+    },
+    {
+      "id": "9eab",
+      "username": "murugan",
+      "dob": "2000-02-05",
+      "mobilenumber": "9566569565",
+      "email": "murugan@gmail.com",
+      "password": "1234567890",
+      "qualification": "",
+      "role": "user"
+    },
+    {
+      "id": "ef40",
+      "username": "murugan",
+      "dob": "2000-02-05",
+      "mobilenumber": "9566569565",
+      "email": "murugan@gmail.com",
+      "password": "1234567890",
+      "qualification": "B.Sc",
+      "role": "user"
+    },
+    {
+      "id": "ed06",
+      "username": "murugan",
+      "dob": "2000-02-05",
+      "mobilenumber": "9566569565",
+      "email": "murugan@gmail.com",
+      "password": "1234567890",
+      "qualification": "B.Sc",
+      "role": "user"
+    }
+  
+  ]
+}

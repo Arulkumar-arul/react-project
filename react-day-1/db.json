@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "cd96",
+      "username": "ARULKUMAR",
+      "dob": "2025-09-13",
+      "mobilenumber": "09876543212",
+      "email": "arulkumar@gmail.com",
+      "password": "arul123",
+      "qualification": "B.Sc",
+      "role": "admin"
+    }
+  ]
+}
